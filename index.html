@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173d2b">
+  <title>Fulsun Flors — Bunga, Cerita & Pengetahuan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar">
+  <a class="brand" href="#beranda">Fulsun <span>Flors</span><small>FLOWERS &amp; LEARNING</small></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#beranda">Beranda</a></li>
+    <li><a href="#layanan">Layanan</a></li>
+    <li><a href="#belajar">Belajar Bunga</a></li>
+    <li><a href="#keunggulan">Keunggulan</a></li>
+    <li><a href="#galeri">Galeri</a></li>
+    <li><a href="#multimedia">Multimedia</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="beranda">
+    <div class="hero-copy">
+      <p class="eyebrow">✿ A LITTLE BEAUTY IN EVERY MOMENT</p>
+      <h1>Setiap bunga punya <em>cerita.</em><br>Temukan ceritamu.</h1>
+      <p class="hero-desc">Fulsun Flors menghadirkan rangkaian bunga untuk momen spesial sekaligus ruang seru untuk mengenal keindahan dan ilmu di balik bunga.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#layanan">Jelajahi koleksi <span>↗</span></a>
+        <a class="btn ghost" href="#belajar">Mulai belajar 🌱</a>
+      </div>
+      <div class="hero-note">
+        <span class="spark">✦</span>
+        <span><b>Flowers made with love</b><small>Beauty • Meaning • Knowledge</small></span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-photo">
+        <img src="mawar.jpeg" alt="Rangkaian bunga mawar" onerror="this.src='taman.jpeg'">
+      </div>
+      <div class="floating-tag tag-one">🌷 <span>Bloom beautifully</span></div>
+      <div class="floating-tag tag-two">✿ <span>Learn something new</span></div>
+      <div class="circle-stamp">FULSUN<br>✿<br>FLORS</div>
+    </div>
+  </header>
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro section-wrap">
+    <div class="intro-heading">
+      <p class="eyebrow">WELCOME TO FULSUN FLORS</p>
+      <h2>Lebih dari sekadar<br><em>rangkaian bunga.</em></h2>
+    </div>
+    <p class="intro-text">Di sini kamu bisa menemukan inspirasi hadiah, melihat koleksi rangkaian, dan mengenal bunga dari jenis, bagian, hingga perannya bagi alam. Satu tempat untuk menikmati keindahan sekaligus menambah pengetahuan.</p>
+  </section>
+
+  <!-- ============ LAYANAN ============ -->
+  <section class="section-wrap" id="layanan">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">OUR FLOWER COLLECTION</p>
+        <h2>Menu &amp; layanan <em>kami</em></h2>
+      </div>
+      <p>Rangkaian manis untuk menyampaikan perasaan tanpa harus banyak kata.</p>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-image">
+          <img src="mawar.jpeg" alt="Buket mawar" onerror="this.style.display='none'">
+          <span class="product-emoji">🌹</span>
+        </div>
+        <div class="product-info">
+          <span class="mini-label">CLASSIC</span>
+          <h3>Buket Mawar</h3>
+          <p>Mawar cantik untuk mengungkapkan kasih sayang dan perhatian.</p>
+          <a href="#kontak">Pesan sekarang ↗</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="taman.jpeg" alt="Buket bunga warna-warni" onerror="this.style.display='none'">
+          <span class="product-emoji">💐</span>
+        </div>
+        <div class="product-info">
+          <span class="mini-label">COLORFUL</span>
+          <h3>Buket Mix Flower</h3>
+          <p>Perpaduan warna ceria untuk ulang tahun dan hari istimewa.</p>
+          <a href="#kontak">Pesan sekarang ↗</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="papan.jpeg" alt="Papan bunga" onerror="this.style.display='none'">
+          <span class="product-emoji">🎀</span>
+        </div>
+        <div class="product-info">
+          <span class="mini-label">SPECIAL MOMENT</span>
+          <h3>Papan Bunga</h3>
+          <p>Ucapan spesial untuk wisuda, pernikahan, dan pembukaan usaha.</p>
+          <a href="#kontak">Pesan sekarang ↗</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="tanaman.jpeg" alt="Bunga lili" onerror="this.style.display='none'">
+          <span class="product-emoji">🤍</span>
+        </div>
+        <div class="product-info">
+          <span class="mini-label">ELEGANT</span>
+          <h3>Rangkaian Custom</h3>
+          <p>Ide dan warna bisa disesuaikan dengan selera serta kebutuhanmu.</p>
+          <a href="#kontak">Pesan sekarang ↗</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="small-note">*Harga dan ketersediaan produk dapat dikonfirmasi melalui kontak Fulsun Flors.</p>
+  </section>
+
+  <!-- ============ BELAJAR BUNGA ============ -->
+  <section class="learning-band" id="belajar">
+    <div class="section-wrap">
+      <div class="section-head light">
+        <div>
+          <p class="eyebrow">FLOWER KNOWLEDGE</p>
+          <h2>Yuk, kenali dunia <em>bunga!</em></h2>
+        </div>
+        <p>Belajar hal baru dari tanaman yang sering kita temui.</p>
+      </div>
+
+      <div class="learn-grid">
+        <article class="learn-card">
+          <div class="learn-icon">🌸</div>
+          <h3>Apa itu bunga?</h3>
+          <p>Bunga merupakan organ reproduksi pada tumbuhan berbunga. Serbuk sari dan putik berperan dalam proses pembentukan biji.</p>
+        </article>
+        <article class="learn-card">
+          <div class="learn-icon">🐝</div>
+          <h3>Penyerbukan</h3>
+          <p>Penyerbukan dapat dibantu oleh serangga, angin, atau perantara lain sehingga tumbuhan dapat berkembang biak.</p>
+        </article>
+        <article class="learn-card">
+          <div class="learn-icon">🌻</div>
+          <h3>Fakta unik</h3>
+          <p>Kepala bunga matahari tersusun dari banyak bunga kecil. Warna dan aroma bunga dapat menarik hewan penyerbuk.</p>
+        </article>
+      </div>
+
+      <h3 class="subheading">Kenali beberapa jenis bunga</h3>
+      <div class="flower-types">
+        <div class="type-item">
+          <img src="mawar.jpeg" alt="Mawar">
+          <div><b>Mawar</b><small><i>Rosa sp.</i> — dikenal dengan ragam warna dan kelopaknya.</small></div>
+        </div>
+        <div class="type-item">
+          <img src="tanaman.jpeg" alt="Lili">
+          <div><b>Lili</b><small><i>Lilium sp.</i> — memiliki kelopak lebar dan tampilan elegan.</small></div>
+        </div>
+        <div class="type-item">
+          <img src="taman.jpeg" alt="Bunga taman">
+          <div><b>Bunga taman</b><small>Beragam jenis bunga yang mempercantik area taman.</small></div>
+        </div>
+        <div class="type-item">
+          <img src="buring.jpeg" alt="Baby's breath">
+          <div><b>Baby's breath</b><small>Bunga kecil yang sering menjadi pelengkap rangkaian.</small></div>
+        </div>
+      </div>
+
+      <h3 class="subheading">Bagian-bagian bunga</h3>
+      <div class="parts-grid">
+        <div><span>01</span><b>Kelopak</b><p>Melindungi bunga ketika masih berupa kuncup.</p></div>
+        <div><span>02</span><b>Mahkota</b><p>Bagian berwarna yang dapat menarik perhatian penyerbuk.</p></div>
+        <div><span>03</span><b>Benang sari</b><p>Bagian bunga yang menghasilkan serbuk sari.</p></div>
+        <div><span>04</span><b>Putik</b><p>Organ reproduksi betina pada bunga.</p></div>
+        <div><span>05</span><b>Tangkai</b><p>Menopang bunga dan menghubungkannya dengan batang.</p></div>
+        <div><span>06</span><b>Dasar bunga</b><p>Tempat melekatnya bagian-bagian bunga.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KEUNGGULAN ============ -->
+  <section class="section-wrap" id="keunggulan">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">WHY FULSUN FLORS</p>
+        <h2>Kenapa memilih <em>kami?</em></h2>
+      </div>
+      <p>Kami ingin setiap rangkaian menjadi bagian indah dari ceritamu.</p>
+    </div>
+
+    <div class="benefit-grid">
+      <div class="benefit">
+        <span>🌱</span>
+        <div><h3>Dirangkai dengan perhatian</h3><p>Setiap detail diperhatikan agar rangkaian terlihat menarik.</p></div>
+      </div>
+      <div class="benefit">
+        <span>🎁</span>
+        <div><h3>Cocok untuk hadiah</h3><p>Untuk ulang tahun, wisuda, anniversary, dan momen lainnya.</p></div>
+      </div>
+      <div class="benefit">
+        <span>🎨</span>
+        <div><h3>Bisa request</h3><p>Diskusikan pilihan warna dan konsep rangkaian yang kamu inginkan.</p></div>
+      </div>
+      <div class="benefit">
+        <span>💬</span>
+        <div><h3>Mudah dihubungi</h3><p>Konsultasikan pesanan melalui WhatsApp atau Instagram.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERI ============ -->
+  <section class="gallery-section" id="galeri">
+    <div class="section-wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">A LITTLE FLOWER GALLERY</p>
+          <h2>Galeri <em>inspirasi</em></h2>
+        </div>
+        <p>Beberapa suasana dan keindahan bunga dari Fulsun Flors.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-tile tall">
+          <img src="mawar.jpeg" alt="Mawar">
+          <figcaption><b>Rose moments</b><small>Keindahan mawar</small></figcaption>
+        </figure>
+        <figure class="gallery-tile">
+          <img src="taman.jpeg" alt="Bunga taman">
+          <figcaption><b>Garden colors</b><small>Warna dari alam</small></figcaption>
+        </figure>
+        <figure class="gallery-tile">
+          <img src="tanaman.jpeg" alt="Lili">
+          <figcaption><b>Pure elegance</b><small>Pesona bunga lili</small></figcaption>
+        </figure>
+        <figure class="gallery-tile">
+          <img src="buring.jpeg" alt="Baby's breath">
+          <figcaption><b>Soft details</b><small>Detail yang lembut</small></figcaption>
+        </figure>
+        <figure class="gallery-tile wide">
+          <img src="papan.jpeg" alt="Papan bunga">
+          <figcaption><b>Say it with flowers</b><small>Bunga untuk setiap cerita</small></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MULTIMEDIA ============ -->
+  <section class="multimedia section-wrap" id="multimedia">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">WATCH &amp; LISTEN</p>
+        <h2>Ruang <em>multimedia</em></h2>
+      </div>
+      <p>Nikmati suasana taman sambil melihat dan mendengarkan.</p>
+    </div>
+
+    <div class="media-grid">
+
+      <!-- Musik -->
+      <div class="media-card">
+        <div class="media-title">
+          <span>🎵</span>
+          <div>
+            <h3>Musik latar</h3>
+            <p>Putar atau hentikan musik kapan saja.</p>
+          </div>
+        </div>
+
+        <div class="music-player" id="musicPlayer">
+          <button class="play-btn" id="musicBtn" type="button" aria-pressed="false">
+            <span class="btn-icon" id="musicIcon">▶</span>
+            <span id="musicLabel">Putar musik</span>
+          </button>
+          <div class="wave" id="wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <audio id="bgMusic" loop preload="auto">
+          <source src="musik1.mp4" type="audio/mp4">
+          <source src="audio.wav" type="audio/wav">
+          Browser kamu tidak mendukung audio.
+        </audio>
+
+        <small class="media-hint">Musik instrumental pendek dibuat khusus untuk website Fulsun Flors.</small>
+      </div>
+
+      <!-- Video -->
+      <div class="media-card video-card">
+        <div class="media-title">
+          <span>🎬</span>
+          <div>
+            <h3>Video bunga</h3>
+            <p>Tekan tombol putar untuk melihat video koleksi.</p>
+          </div>
+        </div>
+
+        <div class="video-wrap" id="videoWrap">
+          <video id="flowerVideo" class="is-blurred" playsinline preload="metadata" poster="mawar.jpeg" loop>
+            <source src="bunga1.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+          </video>
+          <button class="video-overlay" id="videoBtn" type="button" aria-pressed="false">
+            <span class="btn-icon" id="videoIcon">▶</span>
+            <span id="videoLabel">Putar video</span>
+          </button>
+        </div>
+
+        <small class="media-hint">Video slideshow bunga. Musik latar otomatis berhenti saat video diputar.</small>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ KONTAK ============ -->
+  <section class="contact-section" id="kontak">
+    <div class="section-wrap contact-inner">
+      <div>
+        <p class="eyebrow">LET'S MAKE SOMEONE SMILE</p>
+        <h2>Punya momen spesial?<br><em>Ceritakan kepada kami.</em></h2>
+        <p>Hubungi Fulsun Flors untuk bertanya tentang koleksi dan pesanan custom.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="https://wa.me/6287784399366" target="_blank" rel="noopener">WhatsApp ↗</a>
+        <a class="btn outline-light" href="https://instagram.com/fulsunflors_" target="_blank" rel="noopener">Instagram ↗</a>
+        <small>WhatsApp: 087784399366</small>
+        <small>Instagram: @fulsunflors_</small>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <a class="brand footer-brand" href="#beranda">Fulsun <span>Flors</span><small>FLOWERS &amp; LEARNING</small></a>
+  <p>Flowers, stories, and little things to learn. 🌷</p>
+  <small>© <span id="year"></span> Fulsun Flors. Made with love.</small>
+</footer>
+
+<button class="top-button" id="topButton" aria-label="Kembali ke atas">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

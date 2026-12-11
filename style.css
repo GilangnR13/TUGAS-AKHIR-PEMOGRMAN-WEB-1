@@ -1,0 +1,1118 @@
+/* =========================================================
+   FULSUN FLORS — STYLESHEET
+   ========================================================= */
+
+/* ---------- Variabel warna ---------- */
+:root {
+  --green: #173d2b;
+  --green2: #28543d;
+  --pink: #d98da1;
+  --cream: #f5f0e6;
+  --muted: #718075;
+}
+
+/* ---------- Reset & dasar ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: #23382c;
+  background: #fbfaf6;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 8% 15%, #f2e8d6 0, transparent 26%),
+    radial-gradient(circle at 90% 45%, #e9f0e5 0, transparent 28%);
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(251, 250, 246, 0.92);
+  backdrop-filter: blur(14px);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid #e9e8df;
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--green);
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.brand span {
+  color: var(--pink);
+}
+
+.brand small {
+  flex-basis: 100%;
+  font: 600 8px "DM Sans";
+  letter-spacing: 3px;
+  color: #88968b;
+  margin-top: 5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 700;
+  color: #536257;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  color: #c56e88;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 26px;
+  color: var(--green);
+  cursor: pointer;
+}
+
+/* ---------- Tipografi umum ---------- */
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #bd7187;
+  margin-bottom: 18px;
+}
+
+.hero h1,
+.section-head h2,
+.intro h2,
+.contact-inner h2 {
+  font: 800 clamp(40px, 5.2vw, 68px) / 1.12 "Playfair Display", serif;
+  letter-spacing: -1.8px;
+  color: var(--green);
+}
+
+h1 em,
+h2 em {
+  color: #c77e91;
+  font-weight: 600;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 650px;
+  padding: 85px 9% 90px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 7%;
+  background: linear-gradient(115deg, #f5f0e6 0%, #fbfaf6 58%, #eef1e8 100%);
+  overflow: hidden;
+}
+
+.hero-desc {
+  max-width: 510px;
+  color: #68776c;
+  margin: 24px 0 30px;
+  font-size: 15px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.hero-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 52px;
+}
+
+.spark {
+  font-size: 30px;
+  color: #ce8498;
+}
+
+.hero-note b,
+.hero-note small {
+  display: block;
+}
+
+.hero-note b {
+  font: 600 13px "Playfair Display";
+}
+
+.hero-note small {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #8b968d;
+}
+
+.hero-art {
+  height: 440px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-photo {
+  width: min(350px, 75%);
+  height: 420px;
+  border-radius: 48% 48% 8px 8px;
+  overflow: hidden;
+  box-shadow: 25px 25px 0 #e6d9d0;
+  transform: rotate(2deg);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floating-tag {
+  position: absolute;
+  background: #fff;
+  padding: 13px 17px;
+  border-radius: 5px;
+  box-shadow: 0 12px 35px #263c2d18;
+  font-size: 12px;
+  color: var(--green);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.tag-one {
+  top: 65px;
+  left: 0;
+}
+
+.tag-two {
+  bottom: 55px;
+  right: 0;
+}
+
+.circle-stamp {
+  position: absolute;
+  right: 3%;
+  top: 5%;
+  width: 88px;
+  height: 88px;
+  border: 1px solid #c77e91;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: #c77e91;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  transform: rotate(12deg);
+  background: #fbfaf6d9;
+}
+
+/* ---------- Tombol ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 22px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.primary {
+  background: var(--green);
+  color: #fff;
+  box-shadow: 0 10px 25px #173d2b25;
+}
+
+.primary:hover {
+  background: #2d6044;
+}
+
+.ghost {
+  border: 1px solid #c8d0c5;
+  color: var(--green);
+}
+
+/* ---------- Section umum ---------- */
+.section-wrap {
+  max-width: 1160px;
+  margin: auto;
+  padding: 95px 30px;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9%;
+  align-items: center;
+}
+
+.intro h2 {
+  font-size: 46px;
+}
+
+.intro-text {
+  color: #69776d;
+  font-size: 14px;
+  max-width: 500px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 35px;
+  margin-bottom: 38px;
+}
+
+.section-head h2 {
+  font-size: 43px;
+}
+
+.section-head > p {
+  max-width: 330px;
+  color: #7b877e;
+  font-size: 13px;
+}
+
+/* ---------- Produk ---------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 19px;
+}
+
+.product-card {
+  background: #fff;
+  box-shadow: 0 8px 30px #23382c0b;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px #23382c15;
+}
+
+.product-image {
+  height: 220px;
+  position: relative;
+  background: #f0eae1;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.product-card:hover img {
+  transform: scale(1.06);
+}
+
+.product-emoji {
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+  font-size: 25px;
+  text-shadow: 0 2px 8px #fff;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.mini-label {
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: #c47b90;
+  font-weight: 800;
+}
+
+.product-info h3 {
+  font: 700 20px "Playfair Display";
+  margin: 5px 0;
+}
+
+.product-info p {
+  font-size: 11px;
+  color: #7c887e;
+  min-height: 56px;
+}
+
+.product-info a {
+  font-size: 11px;
+  font-weight: 700;
+  color: #bd7187;
+  display: inline-block;
+  margin-top: 14px;
+}
+
+.small-note {
+  font-size: 10px;
+  color: #929b93;
+  margin-top: 18px;
+}
+
+/* ---------- Belajar bunga ---------- */
+.learning-band {
+  background: var(--green);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.learning-band::before {
+  content: "✿";
+  position: absolute;
+  right: -20px;
+  top: 20px;
+  font-size: 250px;
+  color: #ffffff08;
+}
+
+.light h2 {
+  color: #fff;
+}
+
+.light .eyebrow {
+  color: #e2a2b2;
+}
+
+.light > p {
+  color: #c5d3c8;
+}
+
+.learn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.learn-card {
+  background: #ffffff0d;
+  border: 1px solid #ffffff22;
+  padding: 25px;
+  border-radius: 5px;
+}
+
+.learn-icon {
+  font-size: 29px;
+  margin-bottom: 13px;
+}
+
+.learn-card h3 {
+  font: 700 20px "Playfair Display";
+  margin-bottom: 8px;
+}
+
+.learn-card p {
+  font-size: 12px;
+  color: #c7d5cb;
+}
+
+.subheading {
+  font: 700 24px "Playfair Display";
+  margin: 55px 0 20px;
+}
+
+.flower-types {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.type-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff0d;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.type-item img {
+  width: 62px;
+  height: 62px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.type-item b,
+.type-item small {
+  display: block;
+}
+
+.type-item b {
+  font: 700 15px "Playfair Display";
+}
+
+.type-item small {
+  font-size: 10px;
+  color: #c3d2c8;
+  line-height: 1.4;
+}
+
+.parts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #ffffff2a;
+  border: 1px solid #ffffff2a;
+}
+
+.parts-grid > div {
+  background: var(--green);
+  padding: 20px;
+}
+
+.parts-grid span {
+  display: block;
+  color: #e2a2b2;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.parts-grid b {
+  font: 700 17px "Playfair Display";
+}
+
+.parts-grid p {
+  font-size: 11px;
+  color: #c5d3c8;
+  margin-top: 5px;
+}
+
+/* ---------- Keunggulan ---------- */
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.benefit {
+  display: flex;
+  gap: 18px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eeeee7;
+}
+
+.benefit > span {
+  font-size: 28px;
+}
+
+.benefit h3 {
+  font: 700 18px "Playfair Display";
+  color: var(--green);
+}
+
+.benefit p {
+  font-size: 12px;
+  color: #78847a;
+  margin-top: 4px;
+}
+
+/* ---------- Galeri ---------- */
+.gallery-section {
+  background: #f1eee6;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  grid-template-rows: 220px 220px;
+  gap: 15px;
+}
+
+.gallery-tile {
+  position: relative;
+  overflow: hidden;
+  background: #ddd;
+}
+
+.gallery-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.gallery-tile:hover img {
+  transform: scale(1.07);
+}
+
+.gallery-tile::after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, #12291dcc);
+}
+
+.gallery-tile figcaption {
+  position: absolute;
+  z-index: 1;
+  bottom: 16px;
+  left: 18px;
+  color: #fff;
+}
+
+.gallery-tile figcaption b,
+.gallery-tile figcaption small {
+  display: block;
+}
+
+.gallery-tile figcaption b {
+  font: 700 19px "Playfair Display";
+}
+
+.gallery-tile figcaption small {
+  font-size: 10px;
+  color: #e2e8e1;
+}
+
+.gallery-tile.tall {
+  grid-row: span 2;
+}
+
+.gallery-tile.wide {
+  grid-column: span 2;
+}
+
+/* ---------- Multimedia ---------- */
+.media-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.media-card {
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 8px 30px #23382c0b;
+  border: 1px solid #eeeee7;
+  display: flex;
+  flex-direction: column;
+}
+
+.media-title {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.media-title > span {
+  font-size: 26px;
+}
+
+.media-title h3 {
+  font: 700 20px "Playfair Display";
+}
+
+.media-title p {
+  font-size: 11px;
+  color: #829087;
+}
+
+.media-hint {
+  display: block;
+  color: #879188;
+  font-size: 10px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+/* --- Pemutar musik --- */
+.music-player {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  background: #f7f5ef;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+
+.play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--green);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+  white-space: nowrap;
+}
+
+.play-btn:hover {
+  background: #2d6044;
+  transform: translateY(-2px);
+}
+
+.play-btn:focus-visible,
+.video-overlay:focus-visible {
+  outline: 2px solid #c77e91;
+  outline-offset: 3px;
+}
+
+.btn-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff26;
+  font-size: 9px;
+}
+
+/* Animasi gelombang kecil saat musik berjalan */
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+}
+
+.wave span {
+  width: 4px;
+  height: 6px;
+  border-radius: 2px;
+  background: #c77e91;
+  opacity: 0.45;
+  transition: height 0.3s;
+}
+
+.wave.is-playing span {
+  opacity: 1;
+  animation: wave 1s ease-in-out infinite;
+}
+
+.wave span:nth-child(2) { animation-delay: 0.15s; }
+.wave span:nth-child(3) { animation-delay: 0.3s; }
+.wave span:nth-child(4) { animation-delay: 0.45s; }
+.wave span:nth-child(5) { animation-delay: 0.6s; }
+
+@keyframes wave {
+  0%, 100% { height: 6px; }
+  50%      { height: 24px; }
+}
+
+/* --- Pemutar video --- */
+.video-wrap {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #17251c;
+}
+
+.video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+/* Video diburamkan sampai pengguna menekan putar */
+.video-wrap video.is-blurred {
+  filter: blur(18px) brightness(0.85);
+  transform: scale(1.08);
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  background: #12291d40;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s, opacity 0.3s;
+}
+
+.video-overlay .btn-icon {
+  width: 56px;
+  height: 56px;
+  font-size: 20px;
+  background: #ffffff33;
+  border: 1px solid #ffffff66;
+  backdrop-filter: blur(4px);
+  transition: transform 0.25s;
+}
+
+.video-overlay:hover .btn-icon {
+  transform: scale(1.08);
+}
+
+/* Saat video sedang berjalan, overlay disembunyikan kecuali saat hover */
+.video-wrap.is-playing .video-overlay {
+  opacity: 0;
+  background: transparent;
+}
+
+.video-wrap.is-playing:hover .video-overlay {
+  opacity: 1;
+  background: #12291d40;
+}
+
+.video-wrap.is-playing .video-overlay .btn-icon {
+  font-size: 15px;
+}
+
+/* ---------- Kontak ---------- */
+.contact-section {
+  background: #1b432f;
+  color: #fff;
+}
+
+.contact-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.contact-inner h2 {
+  font-size: 42px;
+  color: #fff;
+}
+
+.contact-inner > div:first-child > p:last-child {
+  color: #c4d3c8;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 180px;
+}
+
+.outline-light {
+  border: 1px solid #ffffff77;
+  color: #fff;
+}
+
+.contact-actions small {
+  font-size: 10px;
+  color: #c5d3c8;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 45px 20px;
+  text-align: center;
+  background: #112e20;
+  color: #c5d3c8;
+}
+
+footer .brand {
+  justify-content: center;
+  color: #fff;
+  margin: 0 auto 15px;
+  width: max-content;
+}
+
+footer p {
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+footer > small {
+  font-size: 10px;
+  color: #91a398;
+}
+
+/* ---------- Tombol kembali ke atas ---------- */
+.top-button {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: #c77e91;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.25s;
+  box-shadow: 0 5px 18px #0002;
+}
+
+.top-button.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 65px 6%;
+    gap: 3%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .flower-types {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-wrap {
+    padding: 75px 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    height: 72px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: #fbfaf6;
+    padding: 18px 7%;
+    flex-direction: column;
+    gap: 17px;
+    border-bottom: 1px solid #e9e8df;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 55px 7% 65px;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .hero-art {
+    height: 340px;
+    margin-top: 18px;
+  }
+
+  .hero-photo {
+    height: 315px;
+    width: 65%;
+  }
+
+  .tag-one {
+    left: 0;
+    top: 40px;
+  }
+
+  .tag-two {
+    right: 0;
+    bottom: 30px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .intro h2,
+  .section-head h2 {
+    font-size: 36px;
+  }
+
+  .section-head {
+    display: block;
+  }
+
+  .section-head > p {
+    margin-top: 12px;
+  }
+
+  .product-grid {
+    gap: 12px;
+  }
+
+  .product-image {
+    height: 160px;
+  }
+
+  .product-info {
+    padding: 14px;
+  }
+
+  .product-info h3 {
+    font-size: 17px;
+  }
+
+  .product-info p {
+    font-size: 10px;
+  }
+
+  .learn-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flower-types {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .parts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 180px 180px 180px;
+  }
+
+  .gallery-tile.tall {
+    grid-row: span 2;
+  }
+
+  .gallery-tile.wide {
+    grid-column: span 2;
+  }
+
+  .media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .music-player {
+    flex-wrap: wrap;
+  }
+
+  .contact-inner {
+    display: block;
+  }
+
+  .contact-inner h2 {
+    font-size: 34px;
+  }
+
+  .contact-actions {
+    margin-top: 25px;
+  }
+
+  .section-wrap {
+    padding: 65px 20px;
+  }
+}
+
+@media (max-width: 390px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-image {
+    height: 210px;
+  }
+
+  .flower-types {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+}
